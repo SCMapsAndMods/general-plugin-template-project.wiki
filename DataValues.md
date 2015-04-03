@@ -261,67 +261,70 @@ u32 scoutGndRange = Weapon::MaxRange[Unit::GroundWeapon[UnitId::scout]];
 ## units.dat
 The following arrays are available in the units_dat namespace, and can be indexed with the CUnit::id member variable or the UnitId::Enum enumeration (SCBW/enumerations/UnitId.h).
 
-Array           | Type          | Name in DatEdit    | Stored Value
-----------------|---------------|--------------------|---------------
-Graphic         | u8            | Graphics           | [flingy.dat](DataValues#flingy.dat) entry ID
-SubUnit         | u16           | Subunit 1          | [units.dat](DataValues#units.dat) entry ID
-ConstructionGraphic | u32       | Construction       | [images.dat](DataValues#images.dat) entry ID
-ShieldsEnabled  | u8            | Shields Enable     | Unchecked = 0, checked otherwise
-MaxShieldPoints | u16           | Shields            | Same as the shield amount displayed in-game
-MaxHitPoints	s32	Hit Points	256 times the HP amount displayed in-game
-Elevation	u8	Elevation Level	Number between 0-19
-MovementFlags	u8	(Flags in Other Properties section)	Hovering units = 0xC1
-Rank	u8	Rank/Sublabel	Number between 0-22. For Terran units, the index of the sublabel string in stat_txt.tbl is set to (this value) + 549. If the value is 0, no sublabel is displayed
-ComputerIdleOrder	u8	Computer Idle	orders.dat entry ID
-HumanIdleOrder	u8	Human Idle	orders.dat entry ID
-ReturnToIdleOrder	u8	Return to Idle	orders.dat entry ID
-AttackUnitOrder	u8	Attack Unit	orders.dat entry ID
-AttackMoveOrder	u8	Attack Move	orders.dat entry ID
-GroundWeapon	u8	Ground Weapon	weapons.dat entry ID
-MaxGroundHits	u8	Ground Max Hits	
-AirWeapon	u8	Air Weapon	weapons.dat entry ID
-MaxAirHits	u8	Air Max Hits	
-BaseProperty	u32	(Flags in Advance Properties section)	Use the UnitProperty::Enum enumeration to check this flags
-SeekRange	u8	Target Acquisition Range	Measured in matrices
-SightRange	u8	Sight	Measured in matrices. Values larger than 11 may crash the game.
-ArmorUpgrade	u8	Armor Upgrade	upgrades.dat entry ID
-SizeType	u8	Unit Size	0 = Independent, 1 = Small, 2 = Medium, 3 = Large
-ArmorAmount	u8	Vital Statistics > Armor	
-UnitBounds	Box16	Unit Dimensions	
-MineralCost	u16	Build Cost > Minerals	
-GasCost	u16	Build Cost > Gas	
-TimeCost	u16	Build Cost > Time	Measured in frames.
-GroupFlags	GroupFlag	StarEdit Availability Flags	Use the GroupFlag structure as a bitfield
-SupplyProvided	u8	Supply > Provided	2 times the supply amount displayed in-game
-SupplyRequired	u8	Supply > Required	2 times the supply amount displayed in-game
-SpaceRequired	u8	Space > Required	Number between 1-8, or 255 if untransportable
-SpaceProvided	u8	Space > Provided	Number between 0-8
-BuildScore	u16	Score > Build	
-DestroyScore	u16	Score > Destroy	
-MapStringId	u16	Map String	stat_txt.tbl index of the unit's name
-BroodwarOnly	u8	Build Cost > Broodwar	Unchecked = 0, checked otherwise
-weapons.dat
+Array               | Type          | Name in DatEdit    | Stored Value
+--------------------|---------------|--------------------|---------------
+Graphic             | u8            | Graphics           | [flingy.dat](DataValues#flingy.dat) entry ID
+SubUnit             | u16           | Subunit 1          | [units.dat](DataValues#units.dat) entry ID
+ConstructionGraphic | u32           | Construction       | [images.dat](DataValues#images.dat) entry ID
+ShieldsEnabled      | u8            | Shields Enable     | Unchecked = 0, checked otherwise
+MaxShieldPoints     | u16           | Shields            | Same as the shield amount displayed in-game
+MaxHitPoints        | s32           | Hit Points         | 256 times the HP amount displayed in-game
+Elevation           | u8            | Elevation Level    | Number between 0-19
+MovementFlags       | u8            | (Flags in Other Properties section) | Hovering units = 0xC1
+Rank                | u8            | Rank/Sublabel      | Number between 0-22. For Terran units, the index of the sublabel string in stat_txt.tbl is set to (this value) + 549. If the value is 0, no sublabel is displayed
+ComputerIdleOrder   | u8            | Computer Idle      | [orders.dat](DataValues#orders.dat) entry ID
+HumanIdleOrder      | u8            | Human Idle         | [orders.dat](DataValues#orders.dat) entry ID
+ReturnToIdleOrder   | u8            | Return to Idle     | [orders.dat](DataValues#orders.dat) entry ID
+AttackUnitOrder     | u8            | Attack Unit        | [orders.dat](DataValues#orders.dat) entry ID
+AttackMoveOrder     | u8            | Attack Move        | [orders.dat](DataValues#orders.dat) entry ID
+GroundWeapon        | u8            | Ground Weapon      | [weapons.dat](DataValues#weapons.dat) entry ID
+MaxGroundHits       | u8            | Ground Max Hits 
+AirWeapon           | u8            | Air Weapon         | [weapons.dat](DataValues#weapons.dat) entry ID
+MaxAirHits          | u8            | Air Max Hits  
+BaseProperty        | u32           | (Flags in Advance Properties section) | Use the `UnitProperty::Enum` enumeration to check this flags
+SeekRange           | u8            | Target Acquisition Range  Measured in matrices
+SightRange          | u8            | Sight Measured in matrices. Values larger than 11 may crash the game.
+ArmorUpgrade        | u8            | Armor Upgrade upgrades.dat entry ID
+SizeType            | u8            | Unit Size 0 = Independent, 1 = Small, 2 = Medium, 3 = Large
+ArmorAmount         | u8            | Vital Statistics > Armor  
+UnitBounds          | Box16         | Unit Dimensions 
+MineralCost         | u16           | Build Cost > Minerals 
+GasCost             | u16           | Build Cost > Gas  
+TimeCost            | u16           | Build Cost > Time  | Measured in frames.
+GroupFlags          | GroupFlag     | StarEdit Availability Flags Use the GroupFlag structure as a bitfield
+SupplyProvided      | u8            | Supply > Provided  | 2 times the supply amount displayed in-game
+SupplyRequired      | u8            | Supply > Required  | 2 times the supply amount displayed in-game
+SpaceRequired       | u8            | Space > Required   | Number between 1-8, or 255 if untransportable
+SpaceProvided       | u8            | Space > Provided   | Number between 0-8
+BuildScore          | u16           | Score > Build 
+DestroyScore        | u16           | Score > Destroy 
+MapStringId         | u16           | Map String            | `stat_txt.tbl` index of the unit's name
+BroodwarOnly        | u8            | Build Cost > Broodwar | Unchecked = 0, checked otherwise
+
+
+## weapons.dat
 The following arrays are available in the weapons_dat namespace, and can be indexed with the WeaponId::Enum enumeration (SCBW/enumerations/WeaponId.h).
 
-Array	Type	Name in DatEdit	Stored Value
-Label	u16	Label	stat_txt.tbl index of the weapon's name (0 for no label)
-FlingyId	u32	Graphics	flingy.dat entry ID
-TargetFlags	TargetFlag	(Flags in Target Flags section)	Use the TargetFlag structure as a bitfield
-MinRange	u32	Weapon Range > Min	Measured in pixels
-MaxRange	u32	Weapon Range > Max	Measured in pixels
-DamageUpgrade	u8	Damage Properties > Upgrade	upgrades.dat entry ID
-DamageType	u8	Damage Properties > Type	0 = Independent, 1 = Explosive, 2 = Concussive, 3 = Normal, 4 = Ignore Armor
-Behavior	u8	Graphical Properties > Behaviour	Compare with WeaponBehavior::Enum enumeration (SCBW/enumerations.h)
-RemoveAfter	u8	Remove After	Measured in frames
-ExplosionType	u8	Damage Properties > Effect	Compare with WeaponEffect::Enum enumeration (SCBW/enumerations.h)
-InnerSplashRadius	u16	Splash Radii > Inner	Measured in pixels
-MediumSplashRadius	u16	Splash Radii > Medium	Measured in pixels
-OuterSplashRadius	u16	Splash Radii > Outer	Measured in pixels
-DamageAmount	16	Damage Properties > Amount	
-DamageBonus	16	Damage Properties > Bonus	
-Cooldown	u8	Cooldown	Measured in frames
-DamageFactor	u8	Damage Properties > Factor	
-AttackDirection	u8	Attack Angle	Measured in brads
-LaunchSpin	u8	Launch Spin	Measured in brads
-ForwardOffset	u8	Graphical Properties > X Offset	Measured in pixels
-VerticalOffset	u8	Graphical Properties > Y Offset	Measured in pixels
+Array Type  Name in DatEdit Stored Value
+------------------------------------------
+Label u16 Label stat_txt.tbl index of the weapon's name (0 for no label)
+FlingyId  u32 Graphics  flingy.dat entry ID
+TargetFlags TargetFlag  (Flags in Target Flags section) Use the TargetFlag structure as a bitfield
+MinRange  u32 Weapon Range > Min  Measured in pixels
+MaxRange  u32 Weapon Range > Max  Measured in pixels
+DamageUpgrade u8  Damage Properties > Upgrade upgrades.dat entry ID
+DamageType  u8  Damage Properties > Type  0 = Independent, 1 = Explosive, 2 = Concussive, 3 = Normal, 4 = Ignore Armor
+Behavior  u8  Graphical Properties > Behaviour  Compare with WeaponBehavior::Enum enumeration (SCBW/enumerations.h)
+RemoveAfter u8  Remove After  Measured in frames
+ExplosionType u8  Damage Properties > Effect  Compare with WeaponEffect::Enum enumeration (SCBW/enumerations.h)
+InnerSplashRadius u16 Splash Radii > Inner  Measured in pixels
+MediumSplashRadius  u16 Splash Radii > Medium Measured in pixels
+OuterSplashRadius u16 Splash Radii > Outer  Measured in pixels
+DamageAmount  16  Damage Properties > Amount  
+DamageBonus 16  Damage Properties > Bonus 
+Cooldown  u8  Cooldown  Measured in frames
+DamageFactor  u8  Damage Properties > Factor  
+AttackDirection u8  Attack Angle  Measured in brads
+LaunchSpin  u8  Launch Spin Measured in brads
+ForwardOffset u8  Graphical Properties > X Offset Measured in pixels
+VerticalOffset  u8  Graphical Properties > Y Offset Measured in pixels
