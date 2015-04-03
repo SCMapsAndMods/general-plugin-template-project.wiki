@@ -12,7 +12,6 @@ StarCraft uses several types of measurement units that one should know about whe
 * Frame: The basic unit of time. Used in flingy.dat for unit speed and acceleration.
 * Second: Depends on game speed settings. See the table below:
 
-----------------|-----------------------
  **Game Speed** | **Frames Per Second** 
 ----------------|-----------------------
  Slowest        | 6                     
