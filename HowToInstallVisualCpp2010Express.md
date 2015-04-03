@@ -12,27 +12,27 @@ Note that the installer is a stub that downloads the actual install data, and th
 
 ## Install Process
 
-1. Run the installer
+1). Run the installer
 
 ![Run the installer](http://i.imgur.com/bk0Yfpj.png)
 
-2. Read the EULA.
+2). Read the EULA.
 
 ![Read the EULA](http://i.imgur.com/s6wzbeW.png)
 
-3. Check the options page. The SQL Server 2008 Express Service Pack is not necessary for building GPTP, so you can uncheck it to reduce download time and save disk space.
+3). Check the options page. The SQL Server 2008 Express Service Pack is not necessary for building GPTP, so you can uncheck it to reduce download time and save disk space.
 
 ![](http://i.imgur.com/VhUuQzJ.png)
 
-4. Check the installation target path.
+4). Check the installation target path.
 
 ![](http://i.imgur.com/O1qRxYr.png)
 
-5. Start the download & install process
+5). Start the download & install process
 
 ![](http://i.imgur.com/iidUtYD.png)
 
-6. Wait until the installation finishes.
+6). Wait until the installation finishes.
 
 ![](http://i.imgur.com/pR7ujSI.png)
 
