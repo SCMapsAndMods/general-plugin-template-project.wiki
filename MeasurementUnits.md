@@ -12,21 +12,21 @@ StarCraft uses several types of measurement units that one should know about whe
 * Frame: The basic unit of time. Used in flingy.dat for unit speed and acceleration.
 * Second: Depends on game speed settings. See the table below:
 
-|----------------|-----------------------|
-| **Game Speed** | **Frames Per Second** |
-|----------------|-----------------------|
-| Slowest        | 6                     |
-|----------------|-----------------------|
-| Slow           | 12                    |
-|----------------|-----------------------|
-| Normal         | 15                    |
-|----------------|-----------------------|
-| Fast           | 18                    |
-|----------------|-----------------------|
-| Faster         | 21                    |
-|----------------|-----------------------|
-| Fastest        | 24                    |
-|----------------|-----------------------|
+----------------|-----------------------
+ **Game Speed** | **Frames Per Second** 
+----------------|-----------------------
+ Slowest        | 6                     
+----------------|-----------------------
+ Slow           | 12                    
+----------------|-----------------------
+ Normal         | 15                    
+----------------|-----------------------
+ Fast           | 18                    
+----------------|-----------------------
+ Faster         | 21                    
+----------------|-----------------------
+ Fastest        | 24                    
+----------------|-----------------------
 
 ## Angle
 * Binary radian (brad): The basic unit of angle. Used in flingy.dat for unit turn speed (incorrectly labeled "Turn Radius"), as well as in weapons.dat for attack angle and launch spin. 1 brad = 1.40625 degrees, and 256 brad = 360 degrees.
