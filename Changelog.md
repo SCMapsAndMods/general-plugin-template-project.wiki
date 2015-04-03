@@ -112,37 +112,50 @@
 * Fixed a bug that caused Zerg buildings to be completed when attempting to cancel them.
 
 # v2.37
-Library changes
-Added CUnit::getSeekRange(), CUnit::orderToIdle()
-CUnit::hasOverlay() and CSprite::hasOverlay() has been replaced with CUnit::getOverlay() and CSprite::getOverlay().
-Added structures and data constants for changing image color remappings.
-Hook changes
-Recharge Shields hook now supports modifying the recharge distance.
-Bug fixes
-AI: AI High Templars will no longer waste energy on Hallucinations.
-Psi Field hooks: Fixed a bug that caused a crash when saving a game.
-Bunker hooks: The weapon firing effect for Marines and Ghosts in bunkers are now displayed properly.
-Unit Morph hook: Added some missing hook functions.
-Building Morph hook: Zerg melee AI no longer freezes.
-v2.36
-New hooks
-Unit spellcasting AI hook: Because this module is quite large, it is placed in a separate directory (AI/spellcasting.cpp).
-hooks/unit_tooltip.cpp: Customize the tooltip text of the weapon, armor, and shield icons in the unit console.
-hooks/bunker_hooks.cpp: Control bunker attack overlays for specific unit types.
-Added hooks for fine-tuning unit/building morph conditions (hooks/unit_morph.cpp and hooks/building_morph.cpp).
-Hook changes
-The "Damage With" hook module has been renamed to "Weapon Damage" hook module. (File renamed from damage_with.cpp to weapon_damage.cpp.
-Library changes
-CUnit
-Added: CUnit::getLastOwnerId(), CUnit::canDetect(), CUnit::getActiveGroundWeapon(), CUnit::isVisibleTo(), CUnit::order(), CUnit::getLoadedUnit(), CUnit::hasLoadedUnit(), CUnit::canBuild(), CUnit::isFrozen(), CUnit::getName().
-CUnit::canUseTech() has been slightly tweaked.
-API functions:
-scbw::hasOverlay() has been replaced with CUnit::hasOverlay() and CSprite::hasOverlay().
-Added scbw::canWeaponTargetUnit(), scbw::random(), scbw::isUnderDarkSwarm().
-Added: CSprite::isVisibleTo().
-The UnitFinder class now uses callback interface classes instead of templates for receiving callbacks. This should reduce executable code bloat by a little bit.
-Bug fix: The Sight Range Limit Extender will no longer crash games.
-v2.35
+
+## Library changes
+* Added `CUnit::getSeekRange()`, `CUnit::orderToIdle()`
+* `CUnit::hasOverlay()` and `CSprite::hasOverlay()` has been replaced with `CUnit::getOverlay()` and `CSprite::getOverlay()`.
+* Added structures and data constants for changing image color remappings.
+
+## Hook changes
+* Recharge Shields hook now supports modifying the recharge distance.
+
+## Bug fixes
+* AI: AI High Templars will no longer waste energy on Hallucinations.
+* Psi Field hooks: Fixed a bug that caused a crash when saving a game.
+* Bunker hooks: The weapon firing effect for Marines and Ghosts in bunkers are now displayed properly.
+* Unit Morph hook: Added some missing hook functions.
+* Building Morph hook: Zerg melee AI no longer freezes.
+
+# v2.36
+
+## New hooks
+
+* Unit spellcasting AI hook: Because this module is quite large, it is placed in a separate directory (`AI/spellcasting.cpp`).
+* `hooks/unit_tooltip.cpp`: Customize the tooltip text of the weapon, armor, and shield icons in the unit console.
+* `hooks/bunker_hooks.cpp`: Control bunker attack overlays for specific unit types.
+* Added hooks for fine-tuning unit/building morph conditions (`hooks/unit_morph.cpp` and `hooks/building_morph.cpp`).
+
+## Hook changes
+* The "Damage With" hook module has been renamed to "Weapon Damage" hook module. (File renamed from damage_with.cpp to weapon_damage.cpp.
+
+## Library changes
+
+### CUnit
+* Added: `CUnit::getLastOwnerId()`, `CUnit::canDetect()`, `CUnit::getActiveGroundWeapon(), `CUnit::isVisibleTo()`, `CUnit::order()`, `CUnit::getLoadedUnit()`, `CUnit::hasLoadedUnit()`, `CUnit::canBuild()`, `CUnit::isFrozen()`, `CUnit::getName()`.
+* `CUnit::canUseTech()` has been slightly tweaked.
+
+### API functions
+* scbw::hasOverlay() has been replaced with CUnit::hasOverlay() and CSprite::hasOverlay().
+* Added scbw::canWeaponTargetUnit(), scbw::random(), scbw::isUnderDarkSwarm().
+* Added: CSprite::isVisibleTo().
+* The UnitFinder class now uses callback interface classes instead of templates for receiving callbacks. This should reduce executable code bloat by a little bit.
+
+## Bug fixes
+* The Sight Range Limit Extender will no longer crash games.
+
+# v2.35
 New features
 Hooks
 Irradiate proc hooks (hooks/irradiate.cpp)
