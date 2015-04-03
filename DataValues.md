@@ -305,26 +305,92 @@ BroodwarOnly        | u8            | Build Cost > Broodwar | Unchecked = 0, che
 ## weapons.dat
 The following arrays are available in the weapons_dat namespace, and can be indexed with the WeaponId::Enum enumeration (SCBW/enumerations/WeaponId.h).
 
-Array Type  Name in DatEdit Stored Value
-------------------------------------------
-Label u16 Label stat_txt.tbl index of the weapon's name (0 for no label)
-FlingyId  u32 Graphics  flingy.dat entry ID
-TargetFlags TargetFlag  (Flags in Target Flags section) Use the TargetFlag structure as a bitfield
-MinRange  u32 Weapon Range > Min  Measured in pixels
-MaxRange  u32 Weapon Range > Max  Measured in pixels
-DamageUpgrade u8  Damage Properties > Upgrade upgrades.dat entry ID
-DamageType  u8  Damage Properties > Type  0 = Independent, 1 = Explosive, 2 = Concussive, 3 = Normal, 4 = Ignore Armor
-Behavior  u8  Graphical Properties > Behaviour  Compare with WeaponBehavior::Enum enumeration (SCBW/enumerations.h)
-RemoveAfter u8  Remove After  Measured in frames
-ExplosionType u8  Damage Properties > Effect  Compare with WeaponEffect::Enum enumeration (SCBW/enumerations.h)
-InnerSplashRadius u16 Splash Radii > Inner  Measured in pixels
-MediumSplashRadius  u16 Splash Radii > Medium Measured in pixels
-OuterSplashRadius u16 Splash Radii > Outer  Measured in pixels
-DamageAmount  16  Damage Properties > Amount  
-DamageBonus 16  Damage Properties > Bonus 
-Cooldown  u8  Cooldown  Measured in frames
-DamageFactor  u8  Damage Properties > Factor  
-AttackDirection u8  Attack Angle  Measured in brads
-LaunchSpin  u8  Launch Spin Measured in brads
-ForwardOffset u8  Graphical Properties > X Offset Measured in pixels
-VerticalOffset  u8  Graphical Properties > Y Offset Measured in pixels
+Array              | Type       | Name in DatEdit | Stored Value
+-------------------|------------|-----------------|--------------
+Label              | u16        | Label           | stat_txt.tbl index of the weapon's name (0 for no label)
+FlingyId           | u32        | Graphics        | flingy.dat entry ID
+TargetFlags        | TargetFlag | (Flags in Target Flags section) | Use the TargetFlag structure as a bitfield
+MinRange           | u32        | Weapon Range > Min | Measured in pixels
+MaxRange           | u32        | Weapon Range > Max | Measured in pixels
+DamageUpgrade      | u8         | Damage Properties > Upgrade | upgrades.dat entry ID
+DamageType         | u8         | Damage Properties > Type | 0 = Independent, 1 = Explosive, 2 = Concussive, 3 = Normal, 4 = Ignore Armor
+Behavior           | u8         | Graphical Properties > Behaviour | Compare with WeaponBehavior::Enum enumeration (SCBW/enumerations.h)
+RemoveAfter        | u8         | Remove After                    | Measured in frames
+ExplosionType      | u8         | Damage Properties > Effect      | Compare with WeaponEffect::Enum enumeration (SCBW/enumerations.h)
+InnerSplashRadius  | u16        | Splash Radii > Inner            | Measured in pixels
+MediumSplashRadius | u16        | Splash Radii > Medium           | Measured in pixels
+OuterSplashRadius  | u16        | Splash Radii > Outer            | Measured in pixels
+DamageAmount       | 16         | Damage Properties > Amount  
+DamageBonus        | 16         | Damage Properties > Bonus 
+Cooldown           | u8         | Cooldown                        | Measured in frames
+DamageFactor       | u8         | Damage Properties > Factor  
+AttackDirection    | u8         | Attack Angle                    | Measured in brads
+LaunchSpin         | u8         | Launch Spin                     | Measured in brads
+ForwardOffset      | u8         | Graphical Properties > X Offset | Measured in pixels
+VerticalOffset     | u8         | Graphical Properties > Y Offset | Measured in pixels
+
+## flingy.dat
+The following arrays are available in the flingy_dat namespace.
+
+Array           | Type | Name in DatEdit        | Stored Value
+----------------|------|------------------------|---------------------------
+SpriteID        | u16  | Sprite File            | sprites.dat entry ID
+TopSpeed        | u32  | Top Speed              | 256 times the actual speed (pixels per frame)
+Acceleration    | u16  | Acceleration           |
+HaltDistance    | u32  | Halt Distance          |
+TurnSpeed       | u8   | Turn Radius            | Measured in brads per frame
+MovementControl | u8   | Move Control           |  0 = Flingy.dat control; 1 = Partially mobile, weapon; 2 = Iscript.bin control
+
+## sprites.dat
+The following arrays are available in the sprites_dat namespace.
+
+Array           | Type | Name in DatEdit        | Stored Value
+----------------|------|------------------------|---------------------------
+ImageId         | u16  | Image File             | images.dat entry ID
+HpBarSize       | s8   | Health Bar             | Measured in pixels
+IsVisible       | u8   | Is Visible             | Unchecked = 0, checked otherwise
+
+## images.dat
+The following arrays are available in the images_dat namespace, and can be indexed with the ImageId::Enum enumeration (SCBW/enumerations/ImageId.h).
+
+Array           | Type | Name in DatEdit        | Stored Value
+----------------|------|------------------------|---------------------------
+IsTurnable      | u8   | Graphics Turns         | Unchecked = 0, checked otherwise
+IsClickable     | u8   | Clickable              | Unchecked = 0, checked otherwise
+RLE_Function    | u8   | Drawing Properties > Function  | 
+Remapping       | u8   | Drawing Properties > Remapping | 
+
+## upgrades.dat
+The following arrays are available in the upgrades_dat namespace, and can be indexed with the UpgradeId::Enum enumeration (SCBW/enumerations/UpgradeId.h).
+
+Array              | Type | Name in DatEdit        | Stored Value
+-------------------|------|------------------------|---------------------------
+MineralCostBase    | u16  | Base Cost > Minerals   |
+MineralCostFactor  | u16  | Factor Cost > Minerals |
+GasCostBase        | u16  | Base Cost > Gas        |
+GasCostFactor      | u16  | Factor Cost > Gas      |
+TimeCostBase       | u16  | Base Cost > Time       | Measured in frames
+TimeCostFactor     | u16  | Factor Cost > Time     | Measured in frames
+Label              | u16  | Label                  | stat_txt.tbl index of the upgrade's name (0 for no label)
+Race               | u8   | Race                   | 0 = Zerg, 1 = Terran, 2 = Protoss, 3 = All
+MaxRepeats         | u8   | Max Repeats            |
+
+## techdata.dat
+The following arrays are available in the techdata_dat namespace, and can be indexed with the TechId::Enum enumeration (SCBW/enumerations/TechId.h).
+
+Array              | Type | Name in DatEdit          | Stored Value
+-------------------|------|--------------------------|---------------------------
+MineralCost        | u16  | Technology Cost > Minerals  
+GasCost            | u16  | Technology Cost > Vespene 
+TimeCost           | u16  | Technology Cost > Time   | Measured in frames
+EnergyCost         | u16  | Technology Cost > Energy | Same as energy amount displayed in-game
+Label              | u16  | Label                    | stat_txt.tbl index of the technology's name (0 for no label)
+
+## orders.dat
+The following arrays are available in the 'orders_dat' namespace, and can be indexed with the CUnit::mainOrderId, CUnit::secondaryOrderId member variables or the OrderId::Enum enumeration (SCBW/enumerations/OrderId.h).
+
+Array              | Type | Name in DatEdit           | Stored Value
+-------------------|------|---------------------------|---------------------------
+Label              | u16  | Order Properties > Label  | stat_txt.tbl index of the order's name (0 for no label)
+UseWeaponTargeting | u8   | Use Weapon Targeting      | Unchecked = 0, checked otherwise
+TechUsed           | u8   | Order Properties > Energy | techdata.dat entry ID
