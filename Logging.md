@@ -1,4 +1,4 @@
-See the header file: [logger.h](GPTP/src/logger.h)
+See the header file: [logger.h](/GPTP/src/logger.h)
 
 ## Introduction
 
