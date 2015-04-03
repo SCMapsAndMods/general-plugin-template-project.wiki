@@ -15,9 +15,7 @@ Cloak Tech            | hooks/cloak_tech.cpp             | Determine which units
 Consume               | hooks/consume.cpp                | Control Consume target check and spell effects
 Detector              | hooks/detector.cpp               | Control detector requirement and detection range
 Game Hooks            | hooks/game_hooks.cpp  Generic hook functions for modding
-Resource Harvest      | hooks/harvest.cpp 
-Resource amount harvested / carried by workers
-Image ID used to represent resource chunks being carried
+Resource Harvest      | hooks/harvest.cpp                | Resource amount harvested / carried by workers; Image ID used to represent resource chunks being carried
 Psi Field             | hooks/psi_field.cpp Controls which units can provide Psi Fields
 Rally Point           | hooks/rally_point.cpp Controls how rally points are set and used
 Recharge Shields      | hooks/recharge_shields.cpp       | Shield recharge requirements; Shield recharge rate and energy cost
