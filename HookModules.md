@@ -26,8 +26,7 @@ Transfer Tech & Upgrades | hooks/transfer_tech_upgrades.cpp | Determine which te
 Unit Speed            | hooks/unit_speed.cpp             | Controls unit speed, acceleration, and turn speed, factoring in upgrades and status effects
 Unit Morph            | hooks/unit_morph.cpp  Control which unit can morph into other units
 Update Status Effects | hooks/update_status_effects.cpp  | Irradiate damage effect; Other various status effects
-Update Unit State     | hooks/update_unit_state.cpp      | HP and shield regeneration; Terran building burn-down rate; Attack delay after unburrowing; Unit energy regeneration rate
-Cloaking energy consumption rate; Other unit timers
+Update Unit State     | hooks/update_unit_state.cpp      | HP and shield regeneration; Terran building burn-down rate; Attack delay after unburrowing; Unit energy regeneration rate; Cloaking energy consumption rate; Other unit timers
 Weapon Cooldown       | hooks/weapon_cooldown.cpp        | Controls weapon cooldown, factoring in upgrades and status effects
 Weapon Damage         | hooks/weapon_damage.cpp          | Control how weapon damage is applied to a unit. This modifies the behavior of CUnit::damageWith().
 Fire Weapon           | hooks/weapon_fire.cpp            | Control how weapons are fired. This affects the behavior of CUnit::fireWeapon().
