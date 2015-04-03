@@ -1,6 +1,6 @@
 # Introduction
 
-Header file: [graphics/graphics.h](GPTP/src/graphics/graphics.h)
+Header file: [graphics/graphics.h](https://github.com/SCMapsAndMods/general-plugin-template-project/blob/master/GPTP/src/graphics/graphics.h)
 
 The shape drawing module arrived with GPTP v2.33. It provides functions for drawing basic shapes and text on the in-game screen and map.
 
